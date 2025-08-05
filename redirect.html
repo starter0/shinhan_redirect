@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>신한생명 연결 중...</title>
+    <meta charset="UTF-8" />
+    <script>
+      // 1단계: 먼저 cdhg0130.do 로 이동한 후
+      // 2단계: 일정 시간 후 cdhg0140.do로 이동
+      function redirectSequence() {
+        window.location.href = "https://www.shinhanlife.co.kr/hp/cdhg0130.do";
+
+        // 2초 후에 다음 페이지로 자동 이동
+        setTimeout(function () {
+          window.location.href = "https://www.shinhanlife.co.kr/hp/cdhg0140.do";
+        }, 2000);
+      }
+      window.onload = redirectSequence;
+    </script>
+  </head>
+  <body>
+    <p>신한생명 페이지로 이동 중입니다. 잠시만 기다려 주세요...</p>
+  </body>
+</html>
